@@ -1,0 +1,6 @@
+{
+  "name": "Multiplayer 8-Ball Pool",
+  "description": "A real-time authoritative 8-ball pool betting platform with secure backend wallet escrow and state synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
